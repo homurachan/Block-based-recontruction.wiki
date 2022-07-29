@@ -1,5 +1,5 @@
 # How to combine blocks to a whole map
-There are 2 types of situation.
+There are 2 kinds of situation.
 
 First is to combine blocks into a asymmetric unit. In this case you should download this below which is a standalone program.
 
