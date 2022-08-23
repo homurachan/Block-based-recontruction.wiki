@@ -1,4 +1,6 @@
 # How to combine blocks to a whole map
+It should be noted that a block after refinement by RELION or cryoSparc could have a small rotation to original maps. It should be fixed or resampled before combination. 
+
 There are 2 kinds of situation.
 
 First is to combine blocks into a asymmetric unit. In this case you should download this below which is a standalone program.
