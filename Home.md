@@ -40,7 +40,7 @@ Enter output
 
 asdf_out.mrc"
 
-The output map asdf_out.mrc is what you need. Remember to check edge of each blocks, there might be some artifacts if the radius is not carefully choose.
+The output map asdf_out.mrc is what you need. Remember to check edge of each blocks, there might be some artifacts if the radius is not carefully chosen.
 
 It is suggested to run "e2proc3d.py blockN.mrc blockN_norm.mrc --process=normalize.circlemean:radius=MAX_RADIUS" before combining blocks.
 
