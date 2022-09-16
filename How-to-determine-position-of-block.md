@@ -4,7 +4,7 @@ Unzip all files onto "Chimera 1.15 install folder\share". In ubuntu, the general
 
 Open the map that you want to determine position of blocks. Then use "Volume Eraser", like this below:
 ![](https://github.com/homurachan/Block-based-recontruction/blob/master/Wiki3.png)
-Check whether "Origin Index" and "Voxel size" are correct.
+Check whether "Origin Index" or "Voxel size" is correct.
 
 After erase, you can open the "position_for_BBR.txt", which like this.
 ![](https://github.com/homurachan/Block-based-recontruction/blob/master/Wiki4.png)
@@ -24,6 +24,6 @@ Now these coordinates can be directly used in "X/Y/Z position of reconstruction"
 ![alt text](https://github.com/homurachan/Block-based-recontruction/blob/master/BBR.png?raw=true)
 
 
-Determination of radius of block can be done by the radius in Volume Eraser divided by Voxel_Size. Adjust radius to cover all proteins inside block.
+Determination of radius of block can be done by the radius in Volume Eraser divided by Voxel_Size. Adjust radius to cover all target subunit inside block.
 
 Your block size should always be significant larger than what you really want to reconstruct.
