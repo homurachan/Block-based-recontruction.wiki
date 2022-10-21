@@ -1,5 +1,8 @@
 # How to combine blocks to a whole map
-It should be noted that a block after refinement by RELION or cryoSparc could have a small rotation to original maps. It should be fixed or resampled before combination. 
+It should be noted that a block after refinement by RELION or cryoSparc could have a small rotation to original maps.
+
+Check https://github.com/homurachan/Block-based-recontruction/wiki/How-to-fit-block-into-original-map
+for how to correct small rotation.
 
 There are 2 kinds of situation.
 
